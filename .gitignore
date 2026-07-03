@@ -1,0 +1,33 @@
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### Project specific ###
+logs/
+*.ps1
+*.log
+seed_*.sql
+test.sql
+check_syntax.ps1
+verify_ctrl.ps1
+full_strip_bom.ps1
+strip_bom.ps1
+test.ps1
+verify.ps1
